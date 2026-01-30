@@ -1,0 +1,30 @@
+body {
+  width: 220px;
+  font-family: system-ui, sans-serif;
+  text-align: center;
+  padding: 10px;
+}
+
+h2 {
+  margin-bottom: 5px;
+}
+
+#dhikr {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+button {
+  width: 100%;
+  padding: 6px;
+  margin: 8px 0;
+  cursor: pointer;
+}
+
+.counter {
+  margin: 6px 0;
+}
+
+input {
+  width: 60px;
+}
